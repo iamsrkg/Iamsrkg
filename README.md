@@ -28,6 +28,7 @@ Based in Bangkok (UTC+7), open to on-site or remote roles. Thai citizen, so no v
 - [nestjs/swagger #4413](https://github.com/nestjs/swagger/pull/4413): fix + tests for nested optional groups in route paths (in review)
 - [agoda-com/api-agent #19](https://github.com/agoda-com/api-agent/pull/19): serve the last good schema when the tool listing cannot load it, with tests (in review)
 - [PyThaiNLP #1631](https://github.com/PyThaiNLP/pythainlp/pull/1631): fix ThaiSum split marks landing one word early, with tests (in review)
+- [omise/omise-java #195](https://github.com/omise/omise-java/pull/195): fix a race in the payments SDK where charges made at the same moment right after start-up could fail although the charge went through, with a concurrency test (in review)
 - [juspay/hyperswitch #15875](https://github.com/juspay/hyperswitch/pull/15875): contributing guide brought up to date with the current crates and folders (in review)
 - [awesome-remote-mcp-servers #10007](https://github.com/punkpeye/awesome-remote-mcp-servers/pull/10007): added SeamTrip to the Travel section (in review)
 - [seamtrip-plugins](https://github.com/Seamtrip/seamtrip-plugins): the public Claude plugin and MCP server listing for SeamTrip
