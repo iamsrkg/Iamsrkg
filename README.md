@@ -1,6 +1,6 @@
 ### Sudheer Kumar Gupta: backend engineer in Bangkok (Java, Spring Boot, Kafka, AWS)
 
-I build backend services that stay correct when traffic jumps and parts fail. About 5 years at Accenture: Spring Boot microservices for a client platform serving 10,000+ concurrent users (client figure), then Microsoft Graph automation for a Microsoft 365 platform of 40,000+ users. As a freelancer I rebuilt a client management platform in NestJS as the sole engineer.
+I build backend services that stay correct when traffic jumps and parts fail. About 5 years at Accenture: Spring Boot microservices for a client platform serving 10,000+ concurrent users (client figure), then Microsoft Graph automation for a Microsoft 365 platform of 40,000+ users. As a freelancer I rebuilt a client management platform in NestJS as the sole engineer. Now I build and run **[SeamTrip](https://seamtrip.com)**, a door-to-door trip planner for Asia, end to end.
 
 Based in Bangkok (UTC+7), open to on-site or remote roles. Thai citizen, so no visa or work permit needed. I can start now.
 
@@ -12,11 +12,18 @@ Based in Bangkok (UTC+7), open to on-site or remote roles. Thai citizen, so no v
 
 | Project | What it is |
 |---|---|
+| **SeamTrip** · [live site](https://seamtrip.com) · [Claude plugin](https://github.com/Seamtrip/seamtrip-plugins) | What I run now. Plans whole trips door to door in 17 Asian countries and 39 languages: every bus, train and ferry from operator timetables, connection checks, then booking with partners. Java 21 + Spring Boot 4 (Spring Modulith) on PostgreSQL with Flyway and a read replica, Next.js on Cloudflare Workers, a remote MCP server in the official MCP Registry (`com.seamtrip/mcp`). Pre-production stage and 1,000+ end-to-end tests before every release. Code is private; happy to walk through it. |
 | **JodoYatra** · [live site](https://jodoyatra.in) · [case study](https://iamsrkg.github.io/portfolio/#proj-jodoyatra) | My flagship. A train and bus journey planner for India that finds other ways when there is no direct train. Own RAPTOR-style routing engine in TypeScript on worker threads, Next.js web app, 38 languages. Code is private; happy to walk through it. |
 | [**OpsFlow AI**](https://github.com/iamsrkg/opsflow-ai) · [write-up](https://iamsrkg.github.io/portfolio/opsflow/) | A workflow backend in Spring Boot. Transactional outbox to Kafka, idempotent consumers, dead-letter topic, Redis rate limiting, pgvector search. 50 tests on real Kafka, PostgreSQL and Redis. About 590 requests a second at p95 188 ms in a k6 load test. |
 | [**task-management-api**](https://github.com/iamsrkg/task-management-api) | A multi-tenant REST API in Java 21 and Spring Boot 4. JWT with rotating refresh tokens, per-tenant queries, optimistic locking, Redis rate limiting, Flyway. 26 tests in CI. |
 | [**JOB-HUNT**](https://github.com/iamsrkg/JOB-HUNT) | My 2020 college project, a PHP job portal, secured in 2026: prepared statements, bcrypt, CSRF, safe uploads, ownership checks, proved by end-to-end tests in CI. |
 | [**Face gate**](https://github.com/iamsrkg/Video-Based-Dynamic-Human-Authentication-System) · [try it](https://iamsrkg.github.io/Video-Based-Dynamic-Human-Authentication-System/) | Logs who walks past a camera and when. OpenCV with LBPH; the browser version runs in a Web Worker and no frame leaves your device. |
+
+#### Open source
+
+- [career-ops #9922](https://github.com/career-ops-hq/career-ops/pull/9922): fix how job ads saying "N years of experience or equivalent" are parsed (in review)
+- [awesome-remote-mcp-servers #10007](https://github.com/punkpeye/awesome-remote-mcp-servers/pull/10007): added SeamTrip to the Travel section (in review)
+- [seamtrip-plugins](https://github.com/Seamtrip/seamtrip-plugins): the public Claude plugin and MCP server listing for SeamTrip
 
 **Engineering notes:** [404, not 403](https://iamsrkg.github.io/portfolio/notes/404-not-403.html) · [rate limit before auth](https://iamsrkg.github.io/portfolio/notes/rate-limit-before-auth.html) · [optimistic locking](https://iamsrkg.github.io/portfolio/notes/optimistic-locking.html) · [idempotency keys](https://iamsrkg.github.io/portfolio/notes/idempotency-keys.html)
 
