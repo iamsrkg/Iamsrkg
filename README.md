@@ -18,9 +18,7 @@ Based in Bangkok (UTC+7), open to on-site or remote roles. Thai citizen, so no v
 | [**task-management-api**](https://github.com/iamsrkg/task-management-api) | A multi-tenant REST API in Java 21 and Spring Boot 4. JWT with rotating refresh tokens, per-tenant queries, optimistic locking, Redis rate limiting, Flyway. 26 tests in CI. |
 | [**JOB-HUNT**](https://github.com/iamsrkg/JOB-HUNT) | My 2020 college project, a PHP job portal, secured in 2026: prepared statements, bcrypt, CSRF, safe uploads, ownership checks, proved by end-to-end tests in CI. |
 | [**Face gate**](https://github.com/iamsrkg/Video-Based-Dynamic-Human-Authentication-System) · [try it](https://iamsrkg.github.io/Video-Based-Dynamic-Human-Authentication-System/) | Logs who walks past a camera and when. OpenCV with LBPH; the browser version runs in a Web Worker and no frame leaves your device. |
-| [**Remotely**](https://github.com/iamsrkg/remotely) | Control a Mac or Windows PC from a phone. Electron agent, Expo app, WebRTC screen stream, HMAC-signed pairing and signaling, and a small Node relay. |
 | [**Tic-Tac-Toe**](https://github.com/iamsrkg/tic-tac-toe) · [play it](https://iamsrkg.github.io/tic-tac-toe/) | Real-time multiplayer for Android, iOS and the web. React Native and Expo with PubNub pub/sub and presence; game rules as tested pure functions. |
-| [**orca-sessions**](https://github.com/iamsrkg/orca-sessions) | My personal build of the open-source Orca desktop app (Electron, TypeScript) with features I added: per-chat context, cost and working time, a repo health tab with live-site checks, past chats grouped by project. |
 
 #### Open source
 
