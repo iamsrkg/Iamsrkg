@@ -21,7 +21,7 @@ Based in Bangkok (UTC+7), open to on-site or remote roles. Thai citizen, so no v
 
 #### Open source
 
-- [career-ops #9922](https://github.com/career-ops-hq/career-ops/pull/9922): fix how job ads saying "N years of experience or equivalent" are parsed (in review)
+- [career-ops #9922](https://github.com/career-ops-hq/career-ops/pull/9922): fix + tests for job ads saying "N years of experience or equivalent" (closed: the same fix reached main first in #9813; the maintainer thanked me for the tests)
 - [awesome-remote-mcp-servers #10007](https://github.com/punkpeye/awesome-remote-mcp-servers/pull/10007): added SeamTrip to the Travel section (in review)
 - [seamtrip-plugins](https://github.com/Seamtrip/seamtrip-plugins): the public Claude plugin and MCP server listing for SeamTrip
 
